@@ -1,0 +1,15 @@
+{% extends '@theme/index.twig' %}
+{% block title %}{{ page.meta_title|default(page.label, true) }}{% endblock %}
+{% block head %}
+    {% if page.meta_description|default('') %}<meta name="description" content="{{ page.meta_description }}">{% endif %}
+    {% if page.robots|default('') %}<meta name="robots" content="{{ page.robots }}">{% endif %}
+{% endblock %}
+{% block content %}
+<article class="container site-article">
+    <h1>{{ page.label }}</h1>
+    <div class="site-prose">{{ page.content|default('')|raw }}</div>
+    {% for field in ['content_secondary', 'content_tertiary', 'content_quaternary'] %}
+        {% if attribute(page, field)|default('') %}<div class="site-prose">{{ attribute(page, field)|raw }}</div>{% endif %}
+    {% endfor %}
+</article>
+{% endblock %}

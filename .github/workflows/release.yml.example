@@ -1,0 +1,23 @@
+# Enable only after publishing/reviewing a real delivery toolkit commit and configuring the Environments.
+name: Independent Prima site
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      promote-production:
+        description: Explicit promotion intent; production also requires its Environment reviewer
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  actions: read
+jobs:
+  release:
+    uses: Clemweb/Prima/.github/workflows/site-release.yml@REVIEWED_DELIVERY_TOOLKIT_SHA
+    with:
+      toolchain-ref: REVIEWED_DELIVERY_TOOLKIT_SHA
+      promote-production: ${{ github.event_name == 'workflow_dispatch' && inputs.promote-production }}
+    secrets:
+      PRIMA_SOURCE_READ_TOKEN: ${{ secrets.PRIMA_SOURCE_READ_TOKEN }}

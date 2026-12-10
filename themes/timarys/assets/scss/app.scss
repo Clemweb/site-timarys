@@ -1,0 +1,23 @@
+@import "functions";
+@import "variables";
+@import "variables-dark";
+@import "maps";
+@import "mixins";
+@import "utilities";
+@import "root";
+@import "reboot";
+@import "type";
+@import "images";
+@import "containers";
+@import "grid";
+@import "buttons";
+@import "utilities/api";
+:root { --site-ink: #17243b; --site-accent: #355cba; }
+body { color: var(--site-ink); }
+.site-header { padding-block: 1.25rem; border-block-end: 1px solid #e1e6ef; }
+.site-brand { color: inherit; font-weight: 700; text-decoration: none; }
+.site-article { max-width: 60rem; padding-block: clamp(2.5rem, 8vw, 6rem); }
+.site-article h1 { font-size: clamp(2rem, 5vw, 3.5rem); letter-spacing: -.035em; margin-block-end: 2rem; }
+.site-prose { max-width: 72ch; line-height: 1.7; overflow-wrap: anywhere; }
+.site-prose img, .site-prose video { max-width: 100%; height: auto; }
+.site-footer { padding-block: 2rem; border-block-start: 1px solid #e1e6ef; }

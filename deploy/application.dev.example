@@ -1,0 +1,5 @@
+TIMARYS_APP_ORIGIN=https://timarys-app.prima.ws
+
+# Mandatory for native password reauthentication and contract decisions.
+PRIMA_CACHE_ENABLED=true
+PRIMA_CACHE_REQUIRED=true

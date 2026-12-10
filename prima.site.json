@@ -1,0 +1,31 @@
+{
+    "content": {
+        "path": "content"
+    },
+    "deployment": {
+        "database": "postgresql",
+        "server": "apache",
+        "strategy": "atomic-release"
+    },
+    "modules": {
+        "timarys": {
+            "enabled": true,
+            "ref": "feeb9484f39043949a84e32ebf5b369235b6e21c",
+            "source": "Clemweb/module-timarys",
+            "version": "0.7.0"
+        }
+    },
+    "prima": {
+        "ref": "1f1af9bc688d881d88d808382da500997333d5ff",
+        "source": "Clemweb/Prima",
+        "version": "3.5.4"
+    },
+    "schema": 1,
+    "site": {
+        "code": "timarys"
+    },
+    "theme": {
+        "name": "timarys",
+        "path": "themes/timarys"
+    }
+}

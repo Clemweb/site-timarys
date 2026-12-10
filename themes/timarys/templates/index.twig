@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="{{ localized_seo.locale|default(front.locale|default(lang|default('')))|replace({'_':'-'}) }}">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}{{ site.name }}{% endblock %}</title>
+    {% if localized_seo.canonical|default(null) %}<link rel="canonical" href="{{ localized_seo.canonical }}">{% endif %}
+    {% for alternate in localized_seo.alternates|default([]) %}<link rel="alternate" hreflang="{{ alternate.hreflang }}" href="{{ alternate.href }}">{% endfor %}
+    <link rel="stylesheet" href="{{ asset_url('css/app.css', theme.asset_target) }}">
+    {% block head %}{% endblock %}
+</head>
+<body>
+<header class="site-header"><div class="container"><a class="site-brand" href="{{ site.url }}">{{ site.name }}</a></div></header>
+<main>{% block content %}{% endblock %}</main>
+<footer class="site-footer"><div class="container">© {{ 'now'|date('Y') }} {{ site.name }}</div></footer>
+</body>
+</html>

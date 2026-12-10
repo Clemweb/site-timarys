@@ -1,0 +1,20 @@
+{
+    "manifest_sha256": "fb864da094058a00f1f984260e5dc9eae03085736ad6702944c8c47183a48eb1",
+    "packages": {
+        "core": {
+            "content_sha256": "edf7c7f3a559f3cd62a4661f329da0d466847372b4008c86aab3d1318b574648",
+            "ref": "1f1af9bc688d881d88d808382da500997333d5ff",
+            "source": "Clemweb/Prima",
+            "source_state": "committed",
+            "version": "3.5.4"
+        },
+        "module:timarys": {
+            "content_sha256": "0ffe78eda916eeb6f0c5e3bbc219c62f6aecd4be860b752365f1c1d13b1727e1",
+            "ref": "feeb9484f39043949a84e32ebf5b369235b6e21c",
+            "source": "Clemweb/module-timarys",
+            "source_state": "committed",
+            "version": "0.7.0"
+        }
+    },
+    "schema": 1
+}

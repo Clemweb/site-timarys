@@ -1,0 +1,7 @@
+/.prima/
+/var/
+/.env*
+!/.env.local.example
+/vendor/
+/node_modules/
+/public/assets/build/
