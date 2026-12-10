@@ -16,9 +16,9 @@
         }
     },
     "prima": {
-        "ref": "1f1af9bc688d881d88d808382da500997333d5ff",
+        "ref": "e2d8bed69e7b3753c4ed12cadc94c0ec75e61892",
         "source": "Clemweb/Prima",
-        "version": "3.5.4"
+        "version": "3.5.5"
     },
     "schema": 1,
     "site": {
